@@ -1,0 +1,2 @@
+# campfire
+Fast EFG Solver
